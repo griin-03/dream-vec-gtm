@@ -1,0 +1,61 @@
+{
+  "schema_version": "1.0",
+  "name": "VEC Exhibitor Go-To-Market Accelerator (Batch Kit)",
+  "brand_target": "VEC — Vietnam Exposition Center (Exhibitor Sales & Services)",
+  "estimated_credits_per_exhibitor": 1450,
+  "description": "Turns 1 exhibitor intake form (company name, logo, booth number, product photo, target buyer) into a full pre-show, on-site, and post-show marketing kit compliant with VEC Kim Quy Hall branding and LED specs.",
+  "nodes": [
+    {
+      "id": "n1_intake",
+      "type": "Hỏi",
+      "label": "Exhibitor Brief Intake",
+      "fields": ["company_name", "expo_name", "hall_and_booth", "key_product_usp", "languages (VN/EN/JP/KR)", "cta_qr_url"]
+    },
+    {
+      "id": "n2_assets",
+      "type": "Tệp media",
+      "label": "Upload Exhibitor Logo & Product Packshot",
+      "mounts_to": "/resources/session/uploads/"
+    },
+    {
+      "id": "n3_brand_context",
+      "type": "Agent",
+      "label": "Load VEC Hall Specs & Brand Guidelines",
+      "reads": ["/resources/brand/guidelines.md", "/resources/brand/assets/INDEX.tsv"],
+      "output": "Validated VEC Kim Quy Hall visuals, co-branding rules, and LED aspect ratios"
+    },
+    {
+      "id": "n4_copy",
+      "type": "Viết",
+      "label": "Generate Bilingual B2B Buyer Invite Copy",
+      "outputs": ["linkedin_copy", "zalo_oa_copy", "vip_email_invite", "standee_headline"]
+    },
+    {
+      "id": "n5_batch",
+      "type": "Lặp lại",
+      "label": "Batch Over Channels & Languages",
+      "iterate_over": ["9:16 Zalo/Reels Invite", "1:1 LinkedIn/FB Post", "16:9 VIP Email Banner", "2:5 VEC Standee / LED"]
+    },
+    {
+      "id": "n6_render",
+      "type": "Hình ảnh",
+      "label": "Render Co-Branded VEC + Exhibitor Creatives",
+      "depends_on": ["n2_assets", "n3_brand_context", "n4_copy", "n5_batch"],
+      "enforce_safe_zone": true
+    },
+    {
+      "id": "n7_qa",
+      "type": "Quyết định",
+      "label": "Automated Brand, Diacritics & Safe-Zone Gate",
+      "checks": ["aspect_ratio_lock", "vietnamese_ocr_check", "vec_cobrand_logo", "reels_bottom_20_clear"],
+      "on_fail": "auto_retry_max_2"
+    },
+    {
+      "id": "n8_approval",
+      "type": "Quyết định",
+      "label": "VEC Exhibitor Services + Exhibitor Sign-Off (Phê duyệt)",
+      "human_gate": true,
+      "route_to": "Phê duyệt"
+    }
+  ]
+}
