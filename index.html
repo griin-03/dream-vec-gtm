@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>B6 · VEC (Exhibitor Sales &amp; Services) — Unlocking the Unrealized Value of Vita Dream</title>
+  <title>B6 · VEC (Bán gian hàng &amp; Dịch vụ Nhà trưng bày) — Khai mở giá trị Vita Dream</title>
   <style>
     :root {
       --bg: #fafaf9;
@@ -20,8 +20,6 @@
       --teal-bg: #f0fdfa;
       --red: #b91c1c;
       --red-bg: #fef2f2;
-      --purple: #7e22ce;
-      --purple-bg: #faf5ff;
       --radius: 12px;
       --maxw: 1020px;
     }
@@ -32,7 +30,7 @@
       font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
       background: var(--bg);
       color: var(--text);
-      line-height: 1.58;
+      line-height: 1.62;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -57,7 +55,7 @@
     }
     .top-nav a {
       text-decoration: none;
-      font-size: 12.2px;
+      font-size: 12.5px;
       font-weight: 600;
       color: var(--muted);
       padding: 5px 9px;
@@ -72,7 +70,7 @@
       gap: 8px;
       font-size: 12px;
       font-weight: 700;
-      letter-spacing: 0.06em;
+      letter-spacing: 0.04em;
       text-transform: uppercase;
       color: var(--navy);
       background: var(--navy-bg);
@@ -83,14 +81,14 @@
     }
 
     h1 {
-      font-size: clamp(26px, 3.8vw, 39px);
-      line-height: 1.14;
-      letter-spacing: -0.025em;
+      font-size: clamp(25px, 3.6vw, 37px);
+      line-height: 1.18;
+      letter-spacing: -0.02em;
       margin: 0 0 10px;
     }
 
     .lead {
-      font-size: 16.5px;
+      font-size: 16px;
       color: var(--muted);
       margin: 0 0 18px;
       max-width: 840px;
@@ -110,15 +108,15 @@
     .meta-bar a:hover { text-decoration: underline; }
 
     h2 {
-      font-size: 21px;
+      font-size: 20px;
       letter-spacing: -0.015em;
-      margin: 40px 0 12px;
+      margin: 38px 0 12px;
       display: flex;
       align-items: center;
       gap: 10px;
       scroll-margin-top: 64px;
     }
-    h3 { margin: 6px 0 6px; font-size: 15.5px; line-height: 1.3; }
+    h3 { margin: 6px 0 6px; font-size: 15.5px; line-height: 1.35; }
     .sec-num {
       font-size: 12px;
       font-weight: 700;
@@ -156,7 +154,7 @@
       border-radius: var(--radius);
       padding: 14px 16px;
     }
-    .stat .val { font-size: 23px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.15; color: var(--navy); }
+    .stat .val { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; color: var(--navy); }
     .stat .lbl { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
 
     .grid-2 {
@@ -181,7 +179,6 @@
     .card.navy { border-top-color: var(--navy); }
     .card.teal { border-top-color: var(--teal); }
     .card.gold { border-top-color: var(--gold); }
-    .card.purple { border-top-color: var(--purple); }
     .card p, .card li { font-size: 13.5px; color: var(--muted); }
     .card ul { margin: 6px 0 0; padding-left: 18px; }
     .card li { margin-bottom: 5px; }
@@ -199,12 +196,11 @@
     .tag.teal { background: var(--teal-bg); color: var(--teal); }
     .tag.gold { background: var(--gold-bg); color: var(--gold); }
     .tag.red { background: var(--red-bg); color: var(--red); }
-    .tag.purple { background: var(--purple-bg); color: var(--purple); }
 
     table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 13.2px;
+      font-size: 13.3px;
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
@@ -221,7 +217,7 @@
       background: var(--surface-alt);
       font-size: 11.5px;
       text-transform: uppercase;
-      letter-spacing: 0.04em;
+      letter-spacing: 0.03em;
       color: var(--muted);
     }
     tr:last-child td { border-bottom: none; }
@@ -234,7 +230,6 @@
       border-radius: 5px;
     }
 
-    /* Lifecycle timeline */
     .lifecycle {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -261,7 +256,6 @@
     .lc-step h4 { margin: 0 0 6px; font-size: 13.5px; }
     .lc-step p { margin: 0 0 6px; font-size: 12.5px; color: var(--muted); }
 
-    /* Interactive Dual Proof Studio */
     .studio-box {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -300,7 +294,6 @@
       .dual-proof { grid-template-columns: 1fr; }
     }
 
-    /* 16:9 Mock-Booth Pitch Frame */
     .booth-frame {
       position: relative;
       width: 100%;
@@ -311,12 +304,7 @@
       background: #0f2942;
       box-shadow: 0 8px 24px rgba(15, 41, 66, 0.18);
     }
-    .booth-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
+    .booth-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .b-top {
       position: absolute;
       top: 12px; left: 14px; right: 14px;
@@ -348,7 +336,6 @@
       gap: 10px;
     }
 
-    /* 9:16 VIP Invite Frame */
     .poster-frame {
       position: relative;
       width: 100%;
@@ -361,12 +348,7 @@
       margin: 0 auto;
       box-shadow: 0 8px 24px rgba(15, 41, 66, 0.22);
     }
-    .poster-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
+    .poster-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
     .p-top {
       position: absolute;
       top: 0; left: 0; right: 0;
@@ -379,7 +361,7 @@
       display: inline-block;
       font-size: 9.5px;
       font-weight: 700;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.06em;
       text-transform: uppercase;
       color: #fde68a;
       border: 1px solid rgba(253, 230, 138, 0.5);
@@ -387,7 +369,7 @@
       border-radius: 999px;
       margin-bottom: 6px;
     }
-    .p-brand { font-size: 18px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
+    .p-brand { font-size: 18px; font-weight: 800; line-height: 1.15; }
     .p-sub { font-size: 11px; color: #e2e8f0; margin-top: 4px; }
     .p-bottom {
       position: absolute;
@@ -451,7 +433,6 @@
     }
     .kit-link:hover { filter: brightness(0.95); }
 
-    /* Sliders & KPI */
     .sliders {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -505,168 +486,168 @@
 <body>
   <div class="wrap">
     <nav class="top-nav">
-      <a href="#intel">1. VEC &amp; 4 Segments</a>
-      <a href="#lifecycle">2. T−90→T+14 Lifecycle</a>
-      <a href="#packages">3. Value &amp; Pricing Tiers</a>
-      <a href="#demo">4. Dual Live Demo</a>
-      <a href="#roi">5. Revenue Model</a>
-      <a href="#blockers">6. Dream Workarounds</a>
-      <a href="#meeting">7. Thursday Playbook</a>
+      <a href="#intel">1. Hiểu VEC &amp; 4 nhóm khách</a>
+      <a href="#lifecycle">2. Vòng đời triển lãm</a>
+      <a href="#packages">3. 3 gói dịch vụ bán kèm</a>
+      <a href="#demo">4. Demo bấm thử trực tiếp</a>
+      <a href="#roi">5. Bảng tính doanh thu</a>
+      <a href="#blockers">6. Lỗi Dream &amp; cách lách</a>
+      <a href="#meeting">7. Kịch bản họp sáng T5</a>
     </nav>
 
-    <div class="eyebrow">B6 · VEC — Exhibitor Sales &amp; Services · Final GTM Dossier (Day 8)</div>
-    <h1>Turn Vita Dream into VEC's B2B Booth-Closing &amp; Exhibitor-Revenue Engine</h1>
+    <div class="eyebrow">B6 · VEC — Bán gian hàng &amp; Dịch vụ Nhà trưng bày · Bài nộp chính thức (Day 8)</div>
+    <h1>Biến Vita Dream thành công cụ chốt gian hàng &amp; tạo doanh thu dịch vụ cho VEC</h1>
     <p class="lead">
-      Executive GTM dossier for <strong>Vietnam Exposition Center (VEC — Đông Anh, Hanoi)</strong>. Instead of pitching Dream as an internal banner tool, we reframe Dream as a <strong>two-sided B2B revenue engine</strong> across VEC's 130,000 m² Kim Quy Hall: closing larger booths faster during B2B sales, and monetizing a high-margin <strong>Exhibitor Go-To-Market Accelerator</strong> across 20+ mega-expos/year.
+      Hồ sơ chuẩn bị cho team GTM gặp <strong>Trung tâm Hội chợ Triển lãm Quốc gia (VEC — Đông Anh, Hà Nội)</strong> vào sáng Thứ Năm. Thay vì chỉ bán Dream như công cụ làm poster nội bộ (ít việc, dễ bị coi là chi phí), ta định vị Dream giúp VEC <strong>bán được gian hàng lớn hơn</strong> và <strong>mở thêm gói dịch vụ Marketing gian hàng có lãi</strong> cho hàng trăm doanh nghiệp trưng bày ở mỗi kỳ triển lãm.
     </p>
     <div class="meta-bar">
-      <span><strong>Account Owner:</strong> Lê Thanh Tùng (B6)</span>
-      <span><strong>Client Unit:</strong> VEC · Exhibitor Sales &amp; Services (VEFAC / Vingroup)</span>
-      <span><strong>Ready-to-Import Assets:</strong> <a href="https://github.com/griin-03/dream-vec-gtm" target="_blank" rel="noopener">Workflow JSON + Brand Kit ↗</a></span>
+      <span><strong>Người thực hiện:</strong> Lê Thanh Tùng (B6)</span>
+      <span><strong>Khách hàng:</strong> VEC · Bộ phận Bán gian hàng &amp; Dịch vụ Nhà trưng bày (VEFAC / Vingroup)</span>
+      <span><strong>Tài nguyên đính kèm:</strong> <a href="https://github.com/griin-03/dream-vec-gtm" target="_blank" rel="noopener">File Workflow JSON + Bộ Brand Kit ↗</a></span>
     </div>
 
-    <!-- PART 1: DEEP CLIENT INTELLIGENCE & 4 ARCHETYPES -->
-    <h2 id="intel"><span class="sec-num">01</span> Deep Client Intelligence: VEC's Scale &amp; 4 Distinct Exhibitor Archetypes</h2>
+    <!-- PHẦN 1 -->
+    <h2 id="intel"><span class="sec-num">01</span> Hiểu sâu khách hàng: Quy mô VEC &amp; 4 nhóm khách thuê gian hàng</h2>
     <p>
-      Inaugurated in <strong>August 2025</strong> on Trường Sa Rd (Đông Anh, Hanoi, inside Vinhomes Global Gate), VEC is <strong>Southeast Asia's largest exhibition complex</strong> and Top 10 globally (<code>vec.global</code>). Because VEC is a brand-new mega-venue competing against legacy urban halls (ICE Hanoi, SECC HCMC) and regional hubs (BITEC Bangkok, Marina Bay Sands), its <strong>Exhibitor Sales &amp; Services</strong> team must simultaneously win anchor brands AND prove buyer ROI to hundreds of SMEs per show.
+      Khánh thành tháng <strong>8/2025</strong> trên mặt đường Trường Sa (Đông Anh, Hà Nội, thuộc đại đô thị Vinhomes Global Gate), VEC là <strong>tổ hợp triển lãm lớn nhất Đông Nam Á</strong> và Top 10 thế giới (<code>vec.global</code>). Thách thức lớn nhất của bộ phận <strong>Bán gian hàng &amp; Dịch vụ Nhà trưng bày</strong> là làm sao lấp đầy <strong>130.000 m²</strong> quanh năm và khiến doanh nghiệp thuê gian hàng <strong>có khách thật để năm sau thuê tiếp</strong>.
     </p>
 
     <div class="stats">
       <div class="stat">
         <div class="val">90+ ha</div>
-        <div class="lbl">Total complex (18 ha / 10,000+ parking slots; Tứ Liên bridge axis)</div>
+        <div class="lbl">Tổng diện tích toàn khu (hơn 10.000 chỗ đỗ xe, trục cầu Tứ Liên)</div>
       </div>
       <div class="stat">
-        <div class="val">130,000 m²</div>
-        <div class="lbl">Kim Quy Hall (9 grand + 1 central hall, 56m dome, 5,000 kg/m² heavy load)</div>
+        <div class="val">130.000 m²</div>
+        <div class="lbl">Nhà triển lãm Kim Quy (9 sảnh lớn + 1 sảnh trung tâm, tải sàn 5.000 kg/m²)</div>
       </div>
       <div class="stat">
-        <div class="val">20+ ha + 5K</div>
-        <div class="lbl">4 Outdoor Squares (E/W/S/N) + VinPalace Cổ Loa (5,000+ seats)</div>
+        <div class="val">20+ ha + 5.000</div>
+        <div class="lbl">4 quảng trường ngoài trời (Đông/Tây/Nam/Bắc) + Trung tâm Hội nghị VinPalace</div>
       </div>
       <div class="stat">
         <div class="val">2025–2026</div>
-        <div class="lbl">Anchor shows: VITW, FBC ASEAN, VRT&amp;CON, IEAE Hanoi, Vietwater, HYROX</div>
+        <div class="lbl">Các triển lãm lớn: VITW, FBC ASEAN, VRT&amp;CON, IEAE Hà Nội, Vietwater, HYROX</div>
       </div>
     </div>
 
     <table>
       <thead>
         <tr>
-          <th>VEC Customer Archetype</th>
-          <th>Typical Space &amp; Share</th>
-          <th>Real Creative / Business Pain Point</th>
-          <th>Exact Vita Dream Wedge</th>
+          <th>4 nhóm khách của VEC</th>
+          <th>Quy mô thuê điển hình</th>
+          <th>Khó khăn thực tế về hình ảnh &amp; bán hàng</th>
+          <th>Cách Vita Dream giải quyết ngay</th>
         </tr>
       </thead>
       <tbody>
         <tr>
-          <td><strong>1. Global Anchor Brands</strong><br><small>Bosch, Mitsubishi, Samsung, VinFast, Siemens</small></td>
-          <td><code>36–500 m²</code> raw space<br>(High revenue / booth)</td>
-          <td>Slow internal sign-off to upgrade from 36m² → 108m² + LED sponsorship; VEC sales sends flat 2D floorplans.</td>
-          <td><strong>10-Min Personalized Kim Quy Mock-Booth Pitch</strong> showing <em>their</em> pavilion inside Kim Quy Hall.</td>
+          <td><strong>1. Tập đoàn lớn (Khách neo)</strong><br><small>Bosch, Mitsubishi, Samsung, VinFast, Siemens</small></td>
+          <td><code>36–500 m²</code> đất trống tự dựng gian</td>
+          <td>Sale VEC chỉ gửi bản vẽ mặt bằng PDF khô khan → khó thuyết phục khách nâng cấp từ 36 m² lên 108 m² + mua thêm màn LED tài trợ.</td>
+          <td><strong>Ảnh mô phỏng gian hàng cá nhân hóa (10 phút):</strong> đặt luôn thương hiệu khách vào sảnh Kim Quy trước khi đi gặp.</td>
         </tr>
         <tr>
-          <td><strong>2. Domestic &amp; ASEAN SMEs</strong><br><small>Parts, F&amp;B, Machinery, Tech suppliers</small></td>
-          <td><code>9–18 m²</code> shell scheme<br>(<strong>~65% of booth count</strong>)</td>
-          <td>Zero in-house design team; show up with no pre-show buyer invites &amp; ugly standees → low booth traffic → <strong>high churn!</strong></td>
-          <td><strong>Turnkey Exhibitor Go-To-Market Pack</strong> (bundled or 6M VND add-on: VIP invites + standee + recap).</td>
+          <td><strong>2. Doanh nghiệp vừa &amp; nhỏ (SME)</strong><br><small>Linh kiện, cơ khí, F&amp;B, nhà cung cấp</small></td>
+          <td><code>9–18 m²</code> gian tiêu chuẩn<br>(<strong>chiếm ~65% số gian</strong>)</td>
+          <td>Không có đội thiết kế riêng → không gửi thư mời khách trước triển lãm, standee làm xấu → <strong>gian hàng vắng khách → năm sau bỏ không thuê lại!</strong></td>
+          <td><strong>Gói Marketing gian hàng trọn gói</strong> (tặng kèm hoặc bán 6 triệu): thư mời Zalo/LinkedIn + standee + bài cảm ơn sau sự kiện.</td>
         </tr>
         <tr>
-          <td><strong>3. International Organizers</strong><br><small>Informa, Messe Frankfurt, RX, FBC ASEAN, Vinexad</small></td>
-          <td><code>10,000–30,000 m²</code><br>(Whole-hall rentals)</td>
-          <td>Must recruit 300–1,000 exhibitors &amp; 20,000+ visitors across <strong>5 languages</strong> (VN/EN/JP/KR/CN) under tight deadlines.</td>
-          <td><strong>5-Language Batch Localization Workflow</strong> (`Lặp lại` node) for exhibitor &amp; visitor acquisition.</td>
+          <td><strong>3. Đơn vị tổ chức quốc tế</strong><br><small>Informa, Messe Frankfurt, RX, FBC ASEAN, Vinexad</small></td>
+          <td><code>10.000–30.000 m²</code> (thuê trọn sảnh)</td>
+          <td>Cần gọi 300–1.000 nhà trưng bày và 20.000+ khách tham quan bằng <strong>5 ngôn ngữ</strong> (Việt/Anh/Nhật/Hàn/Trung) rất gấp.</td>
+          <td><strong>Workflow dịch &amp; nhân bản 5 thứ tiếng</strong> (dùng nút <code>Lặp lại</code> trên Dream) chỉ trong vài giờ.</td>
         </tr>
         <tr>
-          <td><strong>4. National / Trade Pavilions</strong><br><small>JETRO, KOTRA, CCPIT, VCCI, Provincial Depts</small></td>
-          <td><code>180–600 m²</code> group pavilions (20–50 firms)</td>
-          <td>Strict protocol/logo compliance across dozens of member booths; tedious manual resizing for bilingual signage &amp; directories.</td>
-          <td><strong>Brand-Locked Pavilion Template Workflow</strong> gated by <code>Phê duyệt</code> sign-off.</td>
+          <td><strong>4. Khu gian hàng quốc gia / Hiệp hội</strong><br><small>JETRO Nhật, KOTRA Hàn, VCCI, Sở Công Thương</small></td>
+          <td><code>180–600 m²</code> (gom 20–50 doanh nghiệp)</td>
+          <td>Yêu cầu chuẩn logo, song ngữ nghiêm ngặt cho hàng chục công ty cùng lúc, chỉnh tay rất mất thời gian.</td>
+          <td><strong>Mẫu khóa chuẩn thương hiệu</strong> chạy qua cổng <code>Phê duyệt</code> trước khi xuất in.</td>
         </tr>
       </tbody>
     </table>
 
-    <!-- PART 2: FULL EXHIBITOR LIFECYCLE -->
-    <h2 id="lifecycle"><span class="sec-num">02</span> End-to-End Exhibitor Lifecycle (T−90 → T+14 Days): Where Value Leaks Today</h2>
+    <!-- PHẦN 2 -->
+    <h2 id="lifecycle"><span class="sec-num">02</span> Bản đồ vòng đời 1 kỳ triển lãm (Trước 90 ngày → Sau 14 ngày)</h2>
     <p>
-      Today, VEC's Exhibitor Services stops at physical infrastructure (power, rigging, internet, furniture). Every digital creative touchpoint across the 104-day exhibition cycle is either outsourced slowly or abandoned — creating <strong>5 compounding Dream workflow hooks</strong>:
+      Hiện tại dịch vụ của VEC mới dừng ở phần cứng (điện, nước, internet, bàn ghế). Toàn bộ khâu <strong>hình ảnh kéo khách &amp; truyền thông số</strong> cho từng gian hàng đang bị bỏ ngỏ — đây chính là 5 điểm rơi giá trị lớn nhất cho Vita Dream:
     </p>
 
     <div class="lifecycle">
       <div class="lc-step">
-        <div class="lc-time">T−90 to T−45</div>
-        <h4>1. Booth &amp; Sponsor Sales</h4>
-        <p><strong>Today:</strong> Static PDF floorplans.</p>
-        <p><strong>Dream:</strong> 10-min Personalized Kim Quy Mock-Booth + LED Sponsorship visual.</p>
+        <div class="lc-time">Trước 90–45 ngày</div>
+        <h4>1. Chào bán gian hàng</h4>
+        <p><strong>Hiện tại:</strong> Gửi bản vẽ PDF tĩnh.</p>
+        <p><strong>Dùng Dream:</strong> Tạo nhanh ảnh gian hàng mẫu trong sảnh Kim Quy để dễ chốt gian to.</p>
       </div>
       <div class="lc-step">
-        <div class="lc-time">T−45 to T−14</div>
-        <h4>2. Spec &amp; Signage Prep</h4>
-        <p><strong>Today:</strong> Messy SME print files &amp; wrong LED ratios.</p>
-        <p><strong>Dream:</strong> Auto-resized 80×180 standees, backwalls &amp; 21:9 Hall LEDs.</p>
+        <div class="lc-time">Trước 45–14 ngày</div>
+        <h4>2. Chuẩn bị biển bảng</h4>
+        <p><strong>Hiện tại:</strong> File in SME hay sai kích thước LED.</p>
+        <p><strong>Dùng Dream:</strong> Tự căn chuẩn standee 80×180 cm &amp; màn LED 21:9 của sảnh.</p>
       </div>
       <div class="lc-step hot">
-        <div class="lc-time">T−14 to T−1 ★ HIGHEST ROI</div>
-        <h4>3. Pre-Show Buyer Traffic</h4>
-        <p><strong>Today:</strong> SMEs send 0 invites → empty booths.</p>
-        <p><strong>Dream:</strong> Batch Co-Branded VIP Buyer Invites (Zalo/LinkedIn/Reels + Booth #).</p>
+        <div class="lc-time">Trước 14–1 ngày ★ QUAN TRỌNG NHẤT</div>
+        <h4>3. Kéo khách tới gian hàng</h4>
+        <p><strong>Hiện tại:</strong> SME không gửi thư mời → gian ế khách.</p>
+        <p><strong>Dùng Dream:</strong> Chạy hàng loạt thư mời VIP có sẵn số gian hàng cho Zalo/LinkedIn.</p>
       </div>
       <div class="lc-step">
-        <div class="lc-time">T0 to T+3</div>
-        <h4>4. On-Site Amplification</h4>
-        <p><strong>Today:</strong> Post-event photos arrive 1 week late.</p>
-        <p><strong>Dream:</strong> Same-day VinPalace keynote recaps &amp; live booth highlight Reels.</p>
+        <div class="lc-time">3 ngày diễn ra</div>
+        <h4>4. Truyền thông tại chỗ</h4>
+        <p><strong>Hiện tại:</strong> Xong sự kiện 1 tuần mới có ảnh.</p>
+        <p><strong>Dùng Dream:</strong> Làm nhanh ảnh/video điểm tin trong ngày từ VinPalace &amp; sảnh chính.</p>
       </div>
       <div class="lc-step hot">
-        <div class="lc-time">T+3 to T+14 ★ RENEWAL</div>
-        <h4>5. Lead Follow-Up &amp; Re-Book</h4>
-        <p><strong>Today:</strong> Cold follow-up; slow next-year renewal.</p>
-        <p><strong>Dream:</strong> Exhibitor Thank-You deck + VEC Early-Bird Upgrade Pitch.</p>
+        <div class="lc-time">Sau 3–14 ngày ★ TÁI KÝ</div>
+        <h4>5. Chăm sóc &amp; chốt năm sau</h4>
+        <p><strong>Hiện tại:</strong> Mất hút sau khi dỡ gian.</p>
+        <p><strong>Dùng Dream:</strong> Gửi bộ ảnh cảm ơn khách hàng + đề xuất đặt chỗ sớm năm sau.</p>
       </div>
     </div>
 
-    <!-- PART 3: COMMERCIAL PACKAGING -->
-    <h2 id="packages"><span class="sec-num">03</span> Commercial Packaging: Turning Dream Into High-Margin Ancillary Revenue</h2>
+    <!-- PHẦN 3 -->
+    <h2 id="packages"><span class="sec-num">03</span> Đóng gói thương mại: Biến Dream thành nguồn thu mới cho VEC</h2>
     <div class="callout teal">
-      <strong>Strategic Reframe for VEC Leadership: Zero Net Cost to VEC Marketing Budget</strong>
-      Selling just <strong>50 Gold Exhibitor Packs (6M VND each)</strong> at a single expo generates <strong>300M VND in new ancillary revenue</strong> for VEC Exhibitor Services — paying for VEC's entire annual Vita Dream seat &amp; credit investment with &gt;85% gross margin, while directly driving buyer foot traffic to booths.
+      <strong>Điểm chốt hạ lãnh đạo VEC: Không tốn thêm ngân sách marketing — mà sinh lãi trực tiếp</strong>
+      Chỉ cần bán được <strong>50 Gói Vàng (6 triệu/gói)</strong> trong 1 kỳ triển lãm, bộ phận Dịch vụ Nhà trưng bày của VEC đã thu về <strong>300 triệu VND doanh thu phụ trợ mới</strong> — đủ bù toàn bộ chi phí dùng Vita Dream cả năm với biên lợi nhuận trên 85%, lại giúp khách thuê gian hàng bán được hàng để tái ký năm sau.
     </div>
 
     <div class="grid-3">
       <div class="card navy">
-        <span class="tag navy">Tier 1 · Bundled Free (≥36 m²)</span>
-        <h3>Silver: Booth Upgrade Closer</h3>
+        <span class="tag navy">Gói Bạc · Tặng kèm gian ≥36 m²</span>
+        <h3>Mồi chốt nâng cấp gian hàng</h3>
         <ul>
-          <li><strong>Used by:</strong> VEC Sales Reps as a closing sweetener to upgrade 18m² → 36m²+ booths.</li>
-          <li><strong>Deliverables:</strong> 4 bilingual VIP Buyer Invites (9:16, 1:1, 16:9) + 1 Standee spec resize.</li>
-          <li><strong>Dream cost:</strong> <code>~1,450 cr</code> / exhibitor.</li>
+          <li><strong>Ai dùng:</strong> Sale VEC dùng làm quà tặng để thuyết phục khách nâng từ 18 m² lên 36 m²+.</li>
+          <li><strong>Gồm:</strong> 4 ảnh thư mời khách VIP song ngữ (9:16, 1:1, 16:9) + 1 mẫu standee chuẩn kích thước.</li>
+          <li><strong>Chi phí Dream:</strong> <code>~1.450 credit</code> / gian.</li>
         </ul>
       </div>
       <div class="card teal">
-        <span class="tag teal">Tier 2 · Paid Add-On (6M VND)</span>
-        <h3>Gold: Exhibitor GTM Accelerator</h3>
+        <span class="tag teal">Gói Vàng · Bán thêm 6 triệu/gian</span>
+        <h3>Gói tăng tốc kéo khách gian hàng</h3>
         <ul>
-          <li><strong>Used by:</strong> VEC Exhibitor Services upsold during exhibitor onboarding (T−30).</li>
-          <li><strong>Deliverables:</strong> 12 co-branded assets (Pre-show + Hall LED + 15s Teaser Reel + Post-show Thank-You Pack).</li>
-          <li><strong>Dream cost:</strong> <code>~5,800 cr</code> → <strong>&gt;85% gross margin</strong> for VEC.</li>
+          <li><strong>Ai dùng:</strong> Bộ phận Dịch vụ VEC bán kèm lúc bàn giao thủ tục trước triển lãm 30 ngày.</li>
+          <li><strong>Gồm:</strong> 12 ấn phẩm đồng thương hiệu (Thư mời + Màn LED sảnh + Video ngắn 15 giây + Bộ cảm ơn sau sự kiện).</li>
+          <li><strong>Chi phí Dream:</strong> <code>~5.800 credit</code> → <strong>biên lãi &gt;85%</strong> cho VEC.</li>
         </ul>
       </div>
       <div class="card gold">
-        <span class="tag gold">Tier 3 · Organizer Co-Op (50M+ VND)</span>
-        <h3>Platinum: Whole-Show Factory</h3>
+        <span class="tag gold">Gói Bạch Kim · Cho Ban tổ chức (50M+)</span>
+        <h3>Nhà máy ấn phẩm cho cả triển lãm</h3>
         <ul>
-          <li><strong>Used by:</strong> External organizers (VITW, FBC ASEAN, IEAE) renting full halls.</li>
-          <li><strong>Deliverables:</strong> 5-language visitor/exhibitor recruitment pack + batch kits for 200+ booths via <code>Lặp lại</code> Workflow.</li>
-          <li><strong>Dream volume:</strong> <code>300K–600K cr</code> / show.</li>
+          <li><strong>Ai dùng:</strong> Các đơn vị tổ chức lớn (VITW, FBC ASEAN, IEAE) thuê nguyên sảnh.</li>
+          <li><strong>Gồm:</strong> Bộ tuyển khách 5 ngôn ngữ + xuất hàng loạt cho hơn 200 gian hàng bằng Workflow <code>Lặp lại</code>.</li>
+          <li><strong>Sản lượng Dream:</strong> <code>300.000–600.000 credit</code> / triển lãm.</li>
         </ul>
       </div>
     </div>
 
-    <!-- PART 4: DUAL LIVE THURSDAY PROOF STUDIO -->
-    <h2 id="demo"><span class="sec-num">04</span> Ready-to-Show Thursday Demo: Dual Live VEC Proof Studio</h2>
+    <!-- PHẦN 4: DEMO TRỰC TIẾP -->
+    <h2 id="demo"><span class="sec-num">04</span> Demo sẵn sàng mang đi họp sáng Thứ Năm (Bấm thử trực tiếp)</h2>
     <p style="color:var(--muted);font-size:14.2px;margin-top:0;">
-      GTM can run BOTH proofs live in Thursday's meeting: pick a real target exhibitor below (or type any prospect VEC is pitching this week) to see <strong>Proof A (16:9 Personalized Kim Quy Mock-Booth Pitch)</strong> and <strong>Proof B (9:16 Co-Branded VIP Buyer Invite)</strong> update simultaneously.
+      Trong buổi họp với VEC, team GTM có thể chọn mẫu bên dưới (hoặc <strong>gõ thẳng tên 1 khách hàng VEC đang chào bán tuần này</strong>) để xem cả 2 ấn phẩm cập nhật tức thì: <strong>Ảnh A (Mô phỏng gian hàng 16:9 trong sảnh Kim Quy)</strong> và <strong>Ảnh B (Thư mời khách VIP 9:16 gửi Zalo/LinkedIn)</strong>.
     </p>
 
     <div class="studio-box">
@@ -674,51 +655,49 @@
         <button class="pbtn active" onclick="loadEx(0, this)">Bosch Vietnam · VITW 2026 (108 m²)</button>
         <button class="pbtn" onclick="loadEx(1, this)">Mitsubishi Electric · FBC ASEAN (72 m²)</button>
         <button class="pbtn" onclick="loadEx(2, this)">VinFast Industrial · VRT&amp;CON (250 m²)</button>
-        <button class="pbtn" onclick="loadEx(3, this)">Samsung Electronics · IEAE Hanoi (144 m²)</button>
+        <button class="pbtn" onclick="loadEx(3, this)">Samsung Electronics · IEAE Hà Nội (144 m²)</button>
       </div>
 
       <div class="dual-proof">
-        <!-- Proof A: 16:9 Personalized Mock-Booth Pitch -->
         <div>
-          <div style="font-size:12px;font-weight:700;color:var(--navy);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.04em;">
-            Proof A (Opp #2) · 16:9 Personalized Kim Quy Hall Pavilion Pitch Visual
+          <div style="font-size:12px;font-weight:700;color:var(--navy);margin-bottom:6px;text-transform:uppercase;">
+            Mẫu A (Cho Sale chốt đơn) · Ảnh mô phỏng gian hàng 16:9 tại sảnh Kim Quy
           </div>
           <div class="booth-frame">
-            <img src="assets/vec_mock_booth_16_9.jpg" alt="Personalized Industrial Pavilion inside Kim Quy Hall" />
+            <img src="assets/vec_mock_booth_16_9.jpg" alt="Gian hàng công nghiệp mẫu trong sảnh Kim Quy" />
             <div class="b-top">
-              <span class="b-pill" id="b-expo">VITW 2026 · ANCHOR PAVILION CONCEPT</span>
-              <span class="b-pill" id="b-size">108 m² RAW SPACE · 5,000 kg/m²</span>
+              <span class="b-pill" id="b-expo">VITW 2026 · GIAN HÀNG ĐỀ XUẤT</span>
+              <span class="b-pill" id="b-size">108 m² ĐẤT TRỐNG · TẢI SÀN 5.000 kg/m²</span>
             </div>
             <div class="b-bottom">
               <div>
-                <div style="font-size:11px;color:#fde68a;font-weight:700;letter-spacing:0.05em;">PREPARED EXCLUSIVELY FOR</div>
+                <div style="font-size:11px;color:#fde68a;font-weight:700;">THIẾT KẾ ĐỀ XUẤT RIÊNG CHO</div>
                 <div style="font-size:21px;font-weight:800;line-height:1.15;" id="b-brand">BOSCH VIETNAM</div>
-                <div style="font-size:12px;color:#e2e8f0;" id="b-usp">Smart Factory &amp; Industrial Automation Showcase</div>
+                <div style="font-size:12px;color:#e2e8f0;" id="b-usp">Giải pháp Nhà máy Thông minh &amp; Tự động hóa</div>
               </div>
               <div style="text-align:right;">
-                <div style="background:#c5a059;color:#0f2942;font-size:11px;font-weight:800;padding:4px 10px;border-radius:6px;" id="b-booth">KIM QUY HALL · HALL A · BOOTH A18</div>
-                <div style="font-size:10px;color:#cbd5e1;margin-top:4px;">Vietnam Exposition Center (VEC) · Đông Anh</div>
+                <div style="background:#c5a059;color:#0f2942;font-size:11px;font-weight:800;padding:4px 10px;border-radius:6px;" id="b-booth">SẢNH KIM QUY · HALL A · GIAN A18</div>
+                <div style="font-size:10px;color:#cbd5e1;margin-top:4px;">Trung tâm Triển lãm Quốc gia (VEC) · Đông Anh</div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Proof B: 9:16 Exhibitor VIP Buyer Invite -->
         <div>
-          <div style="font-size:12px;font-weight:700;color:var(--teal);margin-bottom:6px;text-transform:uppercase;letter-spacing:0.04em;text-align:center;">
-            Proof B (Opp #1) · 9:16 VIP Buyer Invite
+          <div style="font-size:12px;font-weight:700;color:var(--teal);margin-bottom:6px;text-transform:uppercase;text-align:center;">
+            Mẫu B (Gói dịch vụ) · Thư mời VIP 9:16
           </div>
           <div class="poster-frame">
-            <img src="assets/vec_kim_quy_invite.jpg" alt="VEC Kim Quy Hall Golden Hour" />
+            <img src="assets/vec_kim_quy_invite.jpg" alt="Nhà triển lãm Kim Quy lúc hoàng hôn" />
             <div class="p-top">
-              <div class="p-expo" id="out-expo">VITW 2026 · OFFICIAL EXHIBITOR</div>
+              <div class="p-expo" id="out-expo">VITW 2026 · NHÀ TRƯNG BÀY CHÍNH THỨC</div>
               <div class="p-brand" id="out-brand">BOSCH VIETNAM</div>
-              <div class="p-sub" id="out-usp">Smart Factory &amp; Industrial Automation Showcase</div>
+              <div class="p-sub" id="out-usp">Giải pháp Nhà máy Thông minh &amp; Tự động hóa</div>
             </div>
             <div class="p-bottom">
-              <div class="p-booth" id="out-booth">KIM QUY HALL · HALL A · BOOTH A18</div>
+              <div class="p-booth" id="out-booth">SẢNH KIM QUY · HALL A · GIAN A18</div>
               <div class="p-cta" id="out-cta">Đặt lịch hẹn B2B 1-1 · Nhận vé VIP miễn phí →</div>
-              <div class="p-venue">VIETNAM EXPOSITION CENTER (VEC) · ĐÔNG ANH, HÀ NỘI</div>
+              <div class="p-venue">TRUNG TÂM TRIỂN LÃM QUỐC GIA (VEC) · ĐÔNG ANH, HÀ NỘI</div>
             </div>
           </div>
         </div>
@@ -726,179 +705,182 @@
 
       <div class="form-grid">
         <div>
-          <label for="in-brand">Target Exhibitor Name:</label>
+          <label for="in-brand">Tên doanh nghiệp trưng bày:</label>
           <input type="text" id="in-brand" value="BOSCH VIETNAM" oninput="renderPoster()" />
         </div>
         <div>
-          <label for="in-expo">VEC Trade Show:</label>
+          <label for="in-expo">Triển lãm tại VEC:</label>
           <select id="in-expo" onchange="renderPoster()">
-            <option value="VITW 2026 · OFFICIAL EXHIBITOR">VITW 2026 (Industry &amp; Tech Week)</option>
-            <option value="FBC ASEAN 2026 · MANUFACTURING">FBC ASEAN 2026 (Manufacturing)</option>
-            <option value="VRT&amp;CON 2026 · RAILWAY TECH">VRT&amp;CON 2026 (Railway Tech)</option>
-            <option value="IEAE HANOI 2026 · ELECTRONICS">IEAE Hanoi 2026 (Electronics)</option>
+            <option value="VITW 2026 · NHÀ TRƯNG BÀY CHÍNH THỨC">VITW 2026 (Tuần lễ Công nghiệp &amp; Công nghệ)</option>
+            <option value="FBC ASEAN 2026 · CÔNG NGHIỆP CHẾ TẠO">FBC ASEAN 2026 (Giao thương Chế tạo)</option>
+            <option value="VRT&amp;CON 2026 · CÔNG NGHỆ ĐƯỜNG SẮT">VRT&amp;CON 2026 (Công nghệ Đường sắt)</option>
+            <option value="IEAE HÀ NỘI 2026 · ĐIỆN TỬ THÔNG MINH">IEAE Hà Nội 2026 (Điện tử &amp; Thiết bị)</option>
           </select>
         </div>
         <div>
-          <label for="in-size">Proposed Booth Spec:</label>
-          <input type="text" id="in-size" value="108 m² RAW SPACE · 5,000 kg/m²" oninput="renderPoster()" />
+          <label for="in-size">Diện tích gian hàng đề xuất:</label>
+          <input type="text" id="in-size" value="108 m² ĐẤT TRỐNG · TẢI SÀN 5.000 kg/m²" oninput="renderPoster()" />
         </div>
         <div>
-          <label for="in-booth">Hall &amp; Booth Number:</label>
-          <input type="text" id="in-booth" value="KIM QUY HALL · HALL A · BOOTH A18" oninput="renderPoster()" />
+          <label for="in-booth">Vị trí sảnh &amp; số gian hàng:</label>
+          <input type="text" id="in-booth" value="SẢNH KIM QUY · HALL A · GIAN A18" oninput="renderPoster()" />
         </div>
         <div>
-          <label for="in-usp">Product / Booth Highlight:</label>
-          <input type="text" id="in-usp" value="Smart Factory &amp; Industrial Automation Showcase" oninput="renderPoster()" />
+          <label for="in-usp">Điểm nổi bật trưng bày tại gian:</label>
+          <input type="text" id="in-usp" value="Giải pháp Nhà máy Thông minh &amp; Tự động hóa" oninput="renderPoster()" />
         </div>
         <div>
-          <label for="in-cta">Buyer CTA (VN / EN):</label>
+          <label for="in-cta">Lời kêu gọi khách tham quan:</label>
           <input type="text" id="in-cta" value="Đặt lịch hẹn B2B 1-1 · Nhận vé VIP miễn phí →" oninput="renderPoster()" />
         </div>
       </div>
 
       <div class="kit-links">
-        <a class="kit-link" href="https://github.com/griin-03/dream-vec-gtm/blob/main/vec_exhibitor_gtm_workflow.json" target="_blank" rel="noopener">⬇ 8-Node Dream Workflow JSON</a>
-        <a class="kit-link" href="https://github.com/griin-03/dream-vec-gtm/blob/main/vec_brand_guidelines.md" target="_blank" rel="noopener">⬇ VEC guidelines.md (/resources/brand/)</a>
-        <a class="kit-link" href="https://github.com/griin-03/dream-vec-gtm/blob/main/vec_assets_index.tsv" target="_blank" rel="noopener">⬇ VEC assets INDEX.tsv</a>
+        <a class="kit-link" href="https://github.com/griin-03/dream-vec-gtm/blob/main/vec_exhibitor_gtm_workflow.json" target="_blank" rel="noopener">⬇ Tải file Workflow Dream 8 bước (JSON)</a>
+        <a class="kit-link" href="https://github.com/griin-03/dream-vec-gtm/blob/main/vec_brand_guidelines.md" target="_blank" rel="noopener">⬇ Tải Nguyên tắc thương hiệu VEC (.md)</a>
+        <a class="kit-link" href="https://github.com/griin-03/dream-vec-gtm/blob/main/vec_assets_index.tsv" target="_blank" rel="noopener">⬇ Tải Danh mục tài sản VEC (INDEX.tsv)</a>
       </div>
     </div>
 
-    <!-- PART 5: REVENUE & CREDIT MODEL -->
-    <h2 id="roi"><span class="sec-num">05</span> VEC Ancillary Revenue &amp; Vita Dream Usage Calculator</h2>
+    <!-- PHẦN 5: BẢNG TÍNH DOANH THU -->
+    <h2 id="roi"><span class="sec-num">05</span> Bảng tính doanh thu dịch vụ cho VEC &amp; sản lượng Credit trên Dream</h2>
+    <p style="color:var(--muted);font-size:14px;margin-top:0;">
+      Kéo thanh trượt ngay trong buổi họp theo số liệu thật của VEC để tính nhanh doanh thu dịch vụ mới mỗi năm và lượng credit chạy qua Vita Dream.
+    </p>
     <div class="studio-box">
       <div class="sliders">
         <div class="s-item">
-          <div class="s-head"><span>Major Trade Shows / Year at VEC</span><strong id="v-expos">12</strong></div>
+          <div class="s-head"><span>Số triển lãm lớn / năm tại VEC</span><strong id="v-expos">12</strong></div>
           <input type="range" id="s-expos" min="4" max="30" step="1" value="12" oninput="calcVec()" />
         </div>
         <div class="s-item">
-          <div class="s-head"><span>Exhibitors Adopting Kit / Show</span><strong id="v-exh">150</strong></div>
+          <div class="s-head"><span>Số gian hàng dùng gói / kỳ triển lãm</span><strong id="v-exh">150</strong></div>
           <input type="range" id="s-exh" min="20" max="500" step="10" value="150" oninput="calcVec()" />
         </div>
         <div class="s-item">
-          <div class="s-head"><span>Add-On Package Price (Million VND)</span><strong id="v-price">6M VND</strong></div>
+          <div class="s-head"><span>Giá bán gói dịch vụ (triệu VND)</span><strong id="v-price">6 triệu</strong></div>
           <input type="range" id="s-price" min="2" max="15" step="1" value="6" oninput="calcVec()" />
         </div>
       </div>
       <div class="kpi-grid">
         <div class="kpi">
-          <div class="v navy" id="k-kits">1,800</div>
-          <div class="l">Exhibitor Marketing Kits / Year</div>
+          <div class="v navy" id="k-kits">1.800</div>
+          <div class="l">Bộ ấn phẩm nhà trưng bày / năm</div>
         </div>
         <div class="kpi">
-          <div class="v" id="k-rev">10.8B VND</div>
-          <div class="l">New VEC Ancillary Revenue / Year</div>
+          <div class="v" id="k-rev">10,8 tỷ VND</div>
+          <div class="l">Doanh thu dịch vụ mới cho VEC / năm</div>
         </div>
         <div class="kpi">
-          <div class="v navy" id="k-cr">2.61M cr</div>
-          <div class="l">Annual Vita Dream Credit Volume (~1,450 cr/kit)</div>
+          <div class="v navy" id="k-cr">2,61 triệu cr</div>
+          <div class="l">Lượng credit chạy trên Dream (~1.450 cr/gói)</div>
         </div>
         <div class="kpi">
-          <div class="v" id="k-assets">7,200+</div>
-          <div class="l">Co-Branded VEC Creatives Circulating Externally</div>
+          <div class="v" id="k-assets">7.200+</div>
+          <div class="l">Ấn phẩm có logo VEC lan tỏa ra bên ngoài</div>
         </div>
       </div>
     </div>
 
-    <!-- PART 6: REAL DREAM PRODUCT FRICTION & DAY-1 WORKAROUNDS -->
-    <h2 id="blockers"><span class="sec-num">06</span> Honest Product Audit: 3 Current Dream Friction Points &amp; Day-1 Workarounds</h2>
+    <!-- PHẦN 6: RÀO CẢN THẬT & CÁCH LÁCH -->
+    <h2 id="blockers"><span class="sec-num">06</span> 3 hạn chế thật hiện tại của Dream &amp; cách xử lý ngay trong ngày đầu</h2>
     <p>
-      Based on direct hands-on testing of <code>dream.vita.day</code>, these 3 current product limits would stall a VEC rollout if GTM doesn't pre-solve them before Thursday:
+      Dựa trên kiểm thử thực tế trên <code>dream.vita.day</code>, có 3 điểm giới hạn của sản phẩm mà team GTM cần lường trước để chạy thử nghiệm cho VEC không bị tắc:
     </p>
     <table>
       <thead>
-        <tr><th>Observed Dream Limitation</th><th>Impact on VEC Rollout</th><th>Exact Day-1 GTM Workaround (Works Today)</th><th>Product Ask (Month 2)</th></tr>
+        <tr><th>Điểm nghẽn thật trên Dream</th><th>Ảnh hưởng tới VEC</th><th>Cách xử lý chạy được ngay sáng T5</th><th>Đề xuất team Product nâng cấp</th></tr>
       </thead>
       <tbody>
         <tr>
-          <td><strong>Gallery <code>Chia sẻ</code> brand wall</strong><br><small><em>"Người ngoài thương hiệu sẽ không mở được."</em></small></td>
-          <td>External exhibitors cannot open a Dream link to approve their kit.</td>
-          <td>Use Dream's live <strong>Google Drive connector</strong> (<code>Tùy chỉnh → Kết nối</code>) to auto-export each exhibitor's folder and send a Drive link.</td>
-          <td>Ship <code>Khách duyệt</code> (Guest Reviewer) expiring link in <code>Phê duyệt</code>.</td>
+          <td><strong>Nút <code>Chia sẻ</code> khóa nội bộ</strong><br><small><em>"Người ngoài thương hiệu sẽ không mở được."</em></small></td>
+          <td>Khách thuê gian hàng ở ngoài không mở được link Dream để duyệt ảnh.</td>
+          <td>Dùng kết nối <strong>Google Drive</strong> sẵn có trong <code>Tùy chỉnh → Kết nối</code> để tự xuất thư mục từng gian hàng rồi gửi link Drive.</td>
+          <td>Mở chế độ <code>Khách duyệt</code> (link hết hạn sau 7 ngày) trong <code>Phê duyệt</code>.</td>
         </tr>
         <tr>
-          <td><strong>Cross-session gallery isolation</strong><br><small>New sessions only mount <code>/resources/brand/</code></small></td>
-          <td>Sales reps starting a new chat won't see Kim Quy Hall renders saved only in <code>Thư viện</code>.</td>
-          <td>Upload all official Kim Quy Hall photos &amp; VEC logos directly into <strong><code>Tài sản thương hiệu</code></strong> using our <code>vec_assets_index.tsv</code>.</td>
-          <td>Add optional "Pin to Brand Assets" button in <code>Thư viện</code>.</td>
+          <td><strong><code>Thư viện</code> bị cách ly giữa các phiên chat</strong><br><small>Phiên mới chỉ đọc <code>/resources/brand/</code></small></td>
+          <td>Sale mở phiên chat mới không tự thấy ảnh sảnh Kim Quy nếu chỉ lưu ở <code>Thư viện</code>.</td>
+          <td>Nạp toàn bộ ảnh sảnh Kim Quy &amp; logo VEC thẳng vào <strong><code>Tài sản thương hiệu</code></strong> theo đúng file <code>vec_assets_index.tsv</code>.</td>
+          <td>Thêm nút "Ghim vào Tài sản thương hiệu" ngay trong <code>Thư viện</code>.</td>
         </tr>
         <tr>
-          <td><strong>0 Zalo / Teams connectors</strong><br><small>19 connectors exist, none for VN team chat</small></td>
-          <td>Exhibitor Services &amp; SMEs coordinate 90% over Zalo.</td>
-          <td>Publish VEC-owned show promos via <strong>Facebook Page / Zernio</strong> connectors; deliver exhibitor packs via 1-click ZIP / Drive link to Zalo.</td>
-          <td>Add Zalo OA &amp; Microsoft Teams notification connector.</td>
+          <td><strong>Chưa có kết nối Zalo / Teams</strong><br><small>19 kết nối hiện tại chưa có chat Việt Nam</small></td>
+          <td>Nhân viên dịch vụ &amp; SME trao đổi 90% qua Zalo.</td>
+          <td>Đăng bài kênh VEC qua <strong>Facebook Page / Zernio</strong>; xuất nhanh file ZIP/link Drive gửi qua Zalo cho nhà trưng bày.</td>
+          <td>Bổ sung kết nối gửi thông báo duyệt qua Zalo OA &amp; Teams.</td>
         </tr>
       </tbody>
     </table>
 
-    <!-- PART 7: THURSDAY MEETING PLAYBOOK & OBJECTION BATTLECARD -->
-    <h2 id="meeting"><span class="sec-num">07</span> Thursday Morning Playbook, 14-Day Pilot &amp; Objection Battlecard</h2>
+    <!-- PHẦN 7: KỊCH BẢN HỌP & PHẢN BIỆN -->
+    <h2 id="meeting"><span class="sec-num">07</span> Kịch bản họp 45 phút sáng Thứ Năm, Pilot 14 ngày &amp; 5 câu phản biện</h2>
     <div class="grid-2">
       <div class="card navy">
-        <span class="tag navy">45-Minute Thursday Agenda</span>
-        <h3>Walk-In Script for GTM</h3>
+        <span class="tag navy">Kịch bản họp 45 phút</span>
+        <h3>Trình tự trao đổi với lãnh đạo VEC</h3>
         <ul>
-          <li><strong>0–10m (Reframe):</strong> Validate VEC's 130,000 m² scale. Ask: <em>"What % of SME exhibitors at VITW/FBC ASEAN didn't bring their own buyer traffic?"</em></li>
-          <li><strong>10–25m (Live Demo):</strong> Type 1 real prospect VEC is pitching this week into Section 04 above → show Mock-Booth + VIP Invite + 8-node Workflow JSON.</li>
-          <li><strong>25–35m (Revenue Proof):</strong> Model 1 upcoming show × 50 Gold Packs (300M VND ancillary revenue) in Section 05.</li>
-          <li><strong>35–45m (Close Pilot):</strong> Lock <strong>1 upcoming Q1 2026 show</strong> for a 14-day pilot (30 pilot exhibitors + 10 anchor B2B pitches).</li>
+          <li><strong>Phút 0–10 (Đặt vấn đề):</strong> Ghi nhận quy mô 130.000 m² sảnh Kim Quy. Hỏi: <em>"Ở các kỳ như VITW/FBC ASEAN vừa rồi, bao nhiêu % doanh nghiệp SME không tự kéo được khách về gian hàng?"</em></li>
+          <li><strong>Phút 10–25 (Chạy Demo thật):</strong> Gõ tên 1 khách VEC đang chào bán tuần này vào Mục 04 → cho xem ngay Ảnh gian hàng mẫu + Thư mời VIP + Workflow 8 bước.</li>
+          <li><strong>Phút 25–35 (Chốt bài toán tiền):</strong> Kéo bảng tính Mục 05 cho 1 triển lãm × 50 Gói Vàng (thu 300 triệu) → thấy ngay Dream tự nuôi được mình.</li>
+          <li><strong>Phút 35–45 (Chốt chạy thử):</strong> Xin chốt <strong>1 triển lãm gần nhất Q1/2026</strong> để chạy thử 14 ngày (30 nhà trưng bày + 10 khách lớn).</li>
         </ul>
       </div>
       <div class="card teal">
-        <span class="tag teal">Zero-Risk 14-Day Pilot Plan</span>
-        <h3>Execution Timeline</h3>
+        <span class="tag teal">Kế hoạch chạy thử 14 ngày (Không rủi ro)</span>
+        <h3>Lộ trình triển khai ngay sau buổi họp</h3>
         <ul>
-          <li><strong>Days 1–3:</strong> Dream GTM uploads VEC's <code>vec_brand_guidelines.md</code> + Kim Quy Hall assets into <code>/resources/brand/</code> &amp; imports 2 live Workflows.</li>
-          <li><strong>Days 4–7:</strong> VEC Sales generates <strong>10 personalized Mock-Booth pitches</strong> for live anchor prospects.</li>
-          <li><strong>Days 8–14:</strong> VEC Exhibitor Services delivers <strong>30 turnkey Exhibitor Kits</strong> for 1 upcoming show &amp; tracks exhibitor adoption + buyer QR scans.</li>
-          <li><strong>Exit Gate:</strong> ≥70% exhibitor satisfaction + ≥2 booth upgrades → sign annual VEC Exhibitor Services expansion.</li>
+          <li><strong>Ngày 1–3:</strong> Team GTM nạp sẵn bộ <code>vec_brand_guidelines.md</code> + ảnh thật sảnh Kim Quy vào Dream &amp; cài sẵn 2 Workflow.</li>
+          <li><strong>Ngày 4–7:</strong> Sale VEC dùng Dream xuất <strong>10 ảnh gian hàng mẫu</strong> gửi chào bán cho 10 khách lớn.</li>
+          <li><strong>Ngày 8–14:</strong> Bộ phận Dịch vụ giao <strong>30 bộ ấn phẩm kéo khách</strong> cho 30 gian hàng thử nghiệm, đo mức độ hài lòng &amp; lượt quét QR.</li>
+          <li><strong>Tiêu chí chốt mở rộng:</strong> ≥70% nhà trưng bày hài lòng + chốt nâng cấp được ≥2 gian lớn → ký mở rộng cả năm.</li>
         </ul>
       </div>
     </div>
 
     <table>
       <thead>
-        <tr><th>Likely VEC Executive Objection</th><th>Exact GTM Counter-Response</th></tr>
+        <tr><th>Câu hỏi khó VEC có thể đặt ra</th><th>Cách team GTM trả lời gọn &amp; thuyết phục</th></tr>
       </thead>
       <tbody>
         <tr>
-          <td><strong>"External show organizers handle event marketing, not VEC."</strong></td>
-          <td>Organizers market the <em>show</em>; nobody markets the <em>individual 9–18 m² SME booth</em>. When SMEs get no leads, they skip next year — hurting VEC's hall occupancy. VEC owning Exhibitor Success makes VEC sticky for organizers too!</td>
+          <td><strong>"Đơn vị tổ chức triển lãm mới làm marketing, không phải việc của VEC."</strong></td>
+          <td>Ban tổ chức chỉ quảng bá <em>cả sự kiện</em>, không ai làm thư mời riêng cho từng gian hàng SME 9–18 m². SME ế khách sẽ bỏ không quay lại → ảnh hưởng trực tiếp tỷ lệ lấp đầy của VEC. VEC hỗ trợ khâu này sẽ giữ chân cả SME lẫn Ban tổ chức.</td>
         </tr>
         <tr>
-          <td><strong>"B2B industrial exhibitors don't care about Reels or fancy ads."</strong></td>
-          <td>Industrial buyers (factory directors, procurement leads) live on <strong>LinkedIn, Zalo, and Email</strong>. Our Silver/Gold kit generates clean B2B VIP invitations, exact Hall/Booth wayfinding cards, and on-site standees — not dancing TikToks.</td>
+          <td><strong>"Khách công nghiệp B2B không cần video nhảy nhót hay quảng cáo màu mè."</strong></td>
+          <td>Khách mua hàng công nghiệp dùng nhiều <strong>LinkedIn, Zalo và Email</strong>. Gói Bạc/Vàng tập trung đúng vào thư mời khách VIP chỉn chu, chỉ dẫn đúng sảnh &amp; số gian hàng, và standee chuyên nghiệp.</td>
         </tr>
         <tr>
-          <td><strong>"AI might distort the iconic Kim Quy dome architecture."</strong></td>
-          <td>We lock Dream in <strong>Approved-Asset-Only mode</strong> (<code>vec_brand_guidelines.md</code> + official Kim Quy Hall photos in <code>/resources/brand/assets/</code>) + mandatory <code>Phê duyệt</code> review so Kim Quy's architecture is never hallucinated.</td>
+          <td><strong>"Sợ AI vẽ sai kiến trúc mái vòm Kim Quy đặc trưng của VEC."</strong></td>
+          <td>Ta khóa Dream chỉ dùng <strong>ảnh thật đã duyệt của VEC</strong> nạp trong <code>Tài sản thương hiệu</code> và qua bước <code>Phê duyệt</code>, không cho AI tự bịa kiến trúc.</td>
         </tr>
         <tr>
-          <td><strong>"SME exhibitors won't pay 6M VND extra."</strong></td>
-          <td>Bundle Silver <strong>free</strong> into 36 m²+ booths to drive upgrades immediately, and offer Gold as an optional 5–6M VND add-on (still 5× cheaper than hiring a design agency for 12 assets!).</td>
+          <td><strong>"Doanh nghiệp nhỏ không chịu trả thêm 6 triệu đâu."</strong></td>
+          <td>Tặng miễn phí Gói Bạc cho gian từ 36 m² trở lên để kích thích nâng cấp gian to trước; Gói Vàng 6 triệu để tự chọn (vẫn rẻ hơn 4–5 lần thuê agency thiết kế 12 ấn phẩm).</td>
         </tr>
         <tr>
-          <td><strong>"Who on our small team will operate Dream during peak expo weeks?"</strong></td>
-          <td>That's why we deliver a <strong>1-click Batch Workflow (<code>vec_exhibitor_gtm_workflow.json</code>)</strong>: 1 junior Exhibitor Services coordinator processes 50 exhibitors in an afternoon instead of managing 50 agency email threads.</td>
+          <td><strong>"Mùa cao điểm đội VEC ít người, ai ngồi chạy công cụ này?"</strong></td>
+          <td>Nhờ có sẵn <strong>Workflow chạy hàng loạt</strong> (<code>vec_exhibitor_gtm_workflow.json</code>), chỉ cần 1 nhân sự dịch vụ nhập danh sách là xử lý xong 50 gian hàng trong 1 buổi chiều.</td>
         </tr>
       </tbody>
     </table>
 
     <footer>
-      <span>B6 · VEC (Exhibitor Sales &amp; Services) · Lê Thanh Tùng · Final GTM Dossier (Day 8)</span>
+      <span>B6 · VEC (Bán gian hàng &amp; Dịch vụ Nhà trưng bày) · Lê Thanh Tùng · Bài nộp Day 8</span>
       <span>
-        <a href="https://github.com/griin-03/dream-vec-gtm" target="_blank" rel="noopener">GitHub Repo &amp; Starter Kit ↗</a> ·
-        <a href="https://griin-03.github.io/dream-vec-gtm/vec_exhibitor_gtm_workflow.json" target="_blank" rel="noopener">Workflow JSON ↗</a>
+        <a href="https://github.com/griin-03/dream-vec-gtm" target="_blank" rel="noopener">Kho GitHub &amp; Bộ file mẫu ↗</a> ·
+        <a href="https://griin-03.github.io/dream-vec-gtm/vec_exhibitor_gtm_workflow.json" target="_blank" rel="noopener">File Workflow JSON ↗</a>
       </span>
     </footer>
   </div>
 
   <script>
     const EX_PRESETS = [
-      { brand: "BOSCH VIETNAM", expo: "VITW 2026 · OFFICIAL EXHIBITOR", size: "108 m² RAW SPACE · 5,000 kg/m²", usp: "Smart Factory & Industrial Automation Showcase", booth: "KIM QUY HALL · HALL A · BOOTH A18", cta: "Đặt lịch hẹn B2B 1-1 · Nhận vé VIP miễn phí →" },
-      { brand: "MITSUBISHI ELECTRIC", expo: "FBC ASEAN 2026 · MANUFACTURING", size: "72 m² CORNER PAVILION · HEAVY LOAD", usp: "Precision CNC & Factory Robotics Solutions", booth: "KIM QUY HALL · HALL C · BOOTH C04", cta: "Book a Live Demo · Claim Free VIP Buyer Pass →" },
-      { brand: "VINFAST INDUSTRIAL", expo: "VRT&CON 2026 · RAILWAY TECH", size: "250 m² FLAGSHIP CENTRAL PAVILION", usp: "Next-Gen EV Powertrain & Smart Mobility Systems", booth: "KIM QUY CENTRAL HALL · PAVILION P01", cta: "Trải nghiệm trực tiếp · Đăng ký khách VIP →" },
-      { brand: "SAMSUNG ELECTRONICS", expo: "IEAE HANOI 2026 · ELECTRONICS", size: "144 m² ISLAND PAVILION · LED SPONSOR", usp: "AI Display & Commercial Signage Ecosystem", booth: "KIM QUY HALL · HALL B · BOOTH B12", cta: "Gặp đội ngũ B2B · Nhận ưu đãi đối tác tại gian hàng →" }
+      { brand: "BOSCH VIETNAM", expo: "VITW 2026 · NHÀ TRƯNG BÀY CHÍNH THỨC", size: "108 m² ĐẤT TRỐNG · TẢI SÀN 5.000 kg/m²", usp: "Giải pháp Nhà máy Thông minh & Tự động hóa", booth: "SẢNH KIM QUY · HALL A · GIAN A18", cta: "Đặt lịch hẹn B2B 1-1 · Nhận vé VIP miễn phí →" },
+      { brand: "MITSUBISHI ELECTRIC", expo: "FBC ASEAN 2026 · CÔNG NGHIỆP CHẾ TẠO", size: "72 m² GIAN GÓC · CHỊU TẢI NẶNG", usp: "Máy CNC chính xác & Robot công nghiệp", booth: "SẢNH KIM QUY · HALL C · GIAN C04", cta: "Đăng ký xem demo trực tiếp · Nhận thẻ VIP →" },
+      { brand: "VINFAST INDUSTRIAL", expo: "VRT&CON 2026 · CÔNG NGHỆ ĐƯỜNG SẮT", size: "250 m² GIAN TRUNG TÂM ĐẶC BIỆT", usp: "Hệ thống truyền động điện & Di chuyển thông minh", booth: "SẢNH TRUNG TÂM KIM QUY · KHU P01", cta: "Trải nghiệm trực tiếp · Đăng ký khách VIP →" },
+      { brand: "SAMSUNG ELECTRONICS", expo: "IEAE HÀ NỘI 2026 · ĐIỆN TỬ THÔNG MINH", size: "144 m² GIAN ĐẢO · TÀI TRỢ MÀN LED", usp: "Hệ sinh thái Màn hình AI & Hiển thị thương mại", booth: "SẢNH KIM QUY · HALL B · GIAN B12", cta: "Gặp đội ngũ B2B · Nhận ưu đãi đối tác tại gian →" }
     ];
 
     function loadEx(idx, btn) {
@@ -915,21 +897,19 @@
     }
 
     function renderPoster() {
-      const brand = document.getElementById('in-brand').value || 'EXHIBITOR BRAND';
+      const brand = document.getElementById('in-brand').value || 'TÊN DOANH NGHIỆP';
       const expo = document.getElementById('in-expo').value;
       const size = document.getElementById('in-size').value;
       const usp = document.getElementById('in-usp').value;
       const booth = document.getElementById('in-booth').value;
       const cta = document.getElementById('in-cta').value;
 
-      // Proof A (16:9 Mock-Booth)
       document.getElementById('b-brand').textContent = brand;
-      document.getElementById('b-expo').textContent = expo.split('·')[0].trim() + ' · ANCHOR PAVILION CONCEPT';
+      document.getElementById('b-expo').textContent = expo.split('·')[0].trim() + ' · GIAN HÀNG ĐỀ XUẤT';
       document.getElementById('b-size').textContent = size;
       document.getElementById('b-usp').textContent = usp;
       document.getElementById('b-booth').textContent = booth;
 
-      // Proof B (9:16 VIP Invite)
       document.getElementById('out-brand').textContent = brand;
       document.getElementById('out-expo').textContent = expo;
       document.getElementById('out-usp').textContent = usp;
@@ -944,18 +924,20 @@
 
       document.getElementById('v-expos').textContent = expos;
       document.getElementById('v-exh').textContent = exh;
-      document.getElementById('v-price').textContent = priceM + 'M VND';
+      document.getElementById('v-price').textContent = priceM + ' triệu';
 
       const kits = expos * exh;
       const revB = (kits * priceM) / 1000;
       const credits = kits * 1450;
       const assets = kits * 4;
 
-      document.getElementById('k-kits').textContent = kits.toLocaleString();
-      document.getElementById('k-rev').textContent = revB.toFixed(1) + 'B VND';
+      document.getElementById('k-kits').textContent = kits.toLocaleString('vi-VN');
+      document.getElementById('k-rev').textContent = revB.toFixed(1).replace('.', ',') + ' tỷ VND';
       document.getElementById('k-cr').textContent =
-        credits >= 1000000 ? (credits / 1000000).toFixed(2) + 'M cr' : (credits / 1000).toFixed(0) + 'K cr';
-      document.getElementById('k-assets').textContent = assets.toLocaleString() + '+';
+        credits >= 1000000
+          ? (credits / 1000000).toFixed(2).replace('.', ',') + ' triệu cr'
+          : (credits / 1000).toFixed(0) + 'K cr';
+      document.getElementById('k-assets').textContent = assets.toLocaleString('vi-VN') + '+';
     }
 
     renderPoster();
